@@ -2,11 +2,15 @@
 
 ## Table of Contents
 
+- [Reference]
 - [Introduction](#Introduction)
 - [Usage Instructions](#Usage-Instructions)
 - [Contributing](#contributing)
 - [Creators](#Creators)
 - [Copyright and license](#Copyright-and-license)
+
+### Reference
+P. Agarwal, D. Bagchi, T. Rambha and V. Pandey (2026). [A bi-criterion Steiner traveling salesperson problem with time windows for last-mile electric vehicle logistics](https://doi.org/10.1016/j.cor.2025.107286). *Computers & Operations Research*, 185, 107286. [[arXiv]](https://arxiv.org/abs/2409.14848)
 
 ### Introduction
 
